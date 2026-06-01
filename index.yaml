@@ -1,0 +1,17 @@
+apiVersion: v1
+entries:
+  chart1:
+  - apiVersion: v2
+    appVersion: "1"
+    created: "2026-06-01T06:03:12.136441076Z"
+    dependencies:
+    - name: nginx
+      repository: https://charts.bitnami.com/bitnami
+      version: 24.0.4
+    description: A Helm chart for Kubernetes
+    digest: 138c410ca2ce56f0b295eac18a3f78a1aaaee2e3d4b983d7a202b0acdf6a2938
+    name: chart1
+    urls:
+    - chart1-1.tgz
+    version: "1"
+generated: "2026-06-01T06:03:12.129614282Z"
